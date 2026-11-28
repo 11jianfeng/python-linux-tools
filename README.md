@@ -8,6 +8,8 @@
 |------|------|------|
 | [pytree](tools/pytree.py) | 树形显示目录结构，支持颜色、深度限制、排除模式 | 标准库 |
 | [sysinfo](tools/sysinfo.py) | 系统信息一览：CPU / 内存 / 磁盘 / 网络 / uptime，支持 JSON 输出 | 标准库 |
+| [du](tools/du.py) | 磁盘占用统计，支持深度/排序/Top N/大小模式切换 | 标准库 |
+| [df](tools/df.py) | 磁盘空间/inode 使用情况，支持类型显示与按路径过滤 | 标准库 |
 
 ## 快速开始
 
