@@ -1,6 +1,7 @@
 # python-linux-tools
 
-一些在 Linux / Termux 上比较实用的小工具集合，纯 Python 3，尽量零第三方依赖。
+一些在 Linux / Termux 上比较实用的小工具集合，纯 Python 3，尽量零第三方依赖
+一些在 Linux / Termux 上比较有趣的小玩具集合
 
 ## 工具列表
 
@@ -20,6 +21,7 @@ chmod +x tools/*.py
 
 ./tools/pytree.py --help
 ./tools/sysinfo.py
+./games/Snake.py
 ```
 
 Termux 上同样适用：
@@ -30,6 +32,7 @@ git clone https://github.com/11jianfeng/python-linux-tools.git
 cd python-linux-tools
 chmod +x tools/*.py
 ./tools/sysinfo.py
+./games/NumberGuessing.py
 ```
 
 ## 工具说明
@@ -72,6 +75,7 @@ chmod +x tools/*.py
 - Python 3.8+
 - Linux：完整支持
 - Termux (Android)：支持，但受 Android 沙箱限制，部分 `/sys`、`/proc` 路径不可读，工具会自动降级
+- 小玩具完全支持 舒适游玩
 
 ## License
 
